@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="318" viewBox="0 0 300 318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="299" height="317" rx="8"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="300" height="318" fill="#0d1117"/>
+<rect x="0" y="0" width="300" height="200" fill="#161b22"/>
+<path d="M0.0 128.0 L70.0 120.0 L150.0 134.0 L230.0 122.0 L300.0 130.0" fill="none" stroke="#1d3550" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="12.0" y="112.0" text-anchor="start" font-size="9" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#7d8590">charles river</text>
+<path d="M210 46 C300 80 285 200 92 168" fill="none" stroke="#7d8590" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M196 96 Q150 128 92 168" fill="none" stroke="#f0883e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="180" cy="88" r="3" fill="#c9d6e3" opacity="0.55"/>
+<circle cx="192" cy="82" r="3" fill="#c9d6e3" opacity="0.55"/>
+<circle cx="206" cy="90" r="3" fill="#c9d6e3" opacity="0.55"/>
+<circle cx="174" cy="102" r="3" fill="#c9d6e3" opacity="0.55"/>
+<circle cx="210" cy="104" r="3" fill="#c9d6e3" opacity="0.55"/>
+<circle cx="198" cy="106" r="3" fill="#c9d6e3" opacity="0.55"/>
+<circle cx="210" cy="46" r="5.5" fill="#161b22" stroke="#c9d6e3" stroke-width="2"/>
+<text x="220.0" y="50.0" text-anchor="start" font-size="10" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#c9d6e3">YARD</text>
+<circle cx="196" cy="96" r="5.5" fill="#161b22" stroke="#c9d6e3" stroke-width="2"/>
+<text x="166.0" y="100.0" text-anchor="end" font-size="10" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#c9d6e3">HOUSES</text>
+<circle cx="92" cy="168" r="5.5" fill="#161b22" stroke="#c9d6e3" stroke-width="2"/>
+<text x="82.0" y="172.0" text-anchor="end" font-size="10" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#c9d6e3">SEC</text>
+<text x="14.0" y="22.0" text-anchor="start" font-size="10" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#f0883e">bike</text>
+<line x1="48" y1="18" x2="66" y2="18" stroke="#f0883e" stroke-width="3"/>
+<text x="78.0" y="22.0" text-anchor="start" font-size="10" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#7d8590">shuttle</text>
+<line x1="132" y1="18" x2="150" y2="18" stroke="#7d8590" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="0" y1="200" x2="300" y2="200" stroke="#30363d"/>
+</g>
+<rect x="0.5" y="0.5" width="299" height="317" rx="8" fill="none" stroke="#30363d"/>
+<text x="16" y="232" font-size="18" font-family="Georgia, 'Times New Roman', serif" fill="#e6edf3">Bike or Shuttle?</text>
+<text x="284" y="302" text-anchor="end" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#f0883e" letter-spacing="0.8">VIEW ↗</text>
+<text x="16" y="257" font-size="13.5" fill="#9198a1">A scrollytelling data story on when a</text>
+<text x="16" y="276" font-size="13.5" fill="#9198a1">Bluebike beats the shuttle to class.</text>
+<text x="16" y="302" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill="#7d8590" letter-spacing="0.3">D3.js · Python · team of three</text>
+</svg>
